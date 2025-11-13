@@ -1,0 +1,1 @@
+select * from SNOWFLAKE_LEARNING_DB.RAW_SCHEMA.order_details

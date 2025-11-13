@@ -1,0 +1,21 @@
+
+version: 2
+
+models:
+    - name: orders
+      description: "An order model model"
+      columns:
+          - name: order_id
+            description: "The primary key for this table"
+            tests:
+                - unique
+                - not_null
+
+    - name: order_details
+      description: "An order details model"
+      columns:
+          - name: order_detail_id
+            description: "The primary key for this table"
+            tests:
+                - unique
+                - not_null
